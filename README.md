@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="600" height="397" alt="menu" src="https://github.com/user-attachments/assets/b4f2f0f0-5a32-4577-acfa-a51a2361a469" />
+<img width="1500" height="600" alt="menu" src="https://github.com/user-attachments/assets/b4f2f0f0-5a32-4577-acfa-a51a2361a469" />
 
 
 
