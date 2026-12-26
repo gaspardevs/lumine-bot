@@ -146,4 +146,4 @@ Projeto independente, sem vínculo com o WhatsApp ou a Meta. O uso de bots pode 
 
 ## Licença
 
-Você pode usar, modificar e distribuir, mas não vender. Veja [LICENSE](LICENSE).
+Você pode usar, modificar e distribuir, mas não vender. Veja [LICENSE](license).
