@@ -1,6 +1,8 @@
 <div align="center">
 
-https://github.com/user-attachments/assets/598a46be-aab7-4bb3-861a-77e00c6a3f32
+<img width="600" height="397" alt="menu" src="https://github.com/user-attachments/assets/b4f2f0f0-5a32-4577-acfa-a51a2361a469" />
+
+
 
 
 # 🌸 Lumine-Bot
