@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/foto-bot.png" alt="Foto do Lumine-Bot" width="220">
+<img src="menu.jpg" alt="Foto do Lumine-Bot" width="1500">
 
 # 🌸 Lumine-Bot
 
