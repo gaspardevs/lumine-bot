@@ -146,4 +146,4 @@ Projeto independente, sem vínculo com o WhatsApp ou a Meta. O uso de bots pode 
 
 ## Licença
 
-Distribuído sob a licença ISC. Veja [LICENSE](LICENSE).
+Distribuído sob a licença ISC. Veja [LICENSE](licença).
