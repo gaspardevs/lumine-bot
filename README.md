@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="menu.jpg" alt="Foto do Lumine-Bot" width="1500">
+https://github.com/user-attachments/assets/598a46be-aab7-4bb3-861a-77e00c6a3f32
+
 
 # 🌸 Lumine-Bot
 
