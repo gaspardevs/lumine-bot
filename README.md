@@ -9,7 +9,7 @@
 ![Versão](https://img.shields.io/badge/vers%C3%A3o-1.0.0-ff69b4)
 ![Node.js](https://img.shields.io/badge/Node.js-JavaScript-339933)
 ![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
-![Licença](https://img.shields.io/badge/licen%C3%A7a-ISC-blue)
+![Licença](https://img.shields.io/badge/licen%C3%A7a-sem%20venda-blue)
 
 Criado por **gasparmodz**
 
@@ -146,4 +146,4 @@ Projeto independente, sem vínculo com o WhatsApp ou a Meta. O uso de bots pode 
 
 ## Licença
 
-Distribuído sob a licença ISC. Veja [LICENSE](licença).
+Você pode usar, modificar e distribuir, mas não vender. Veja [LICENSE](LICENSE).
