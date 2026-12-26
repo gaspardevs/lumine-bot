@@ -81,8 +81,6 @@ As configurações ficam em `database/config/settings.json`:
 
 Algumas funções opcionais também pedem credenciais de API.
 
-> **Segurança:** nunca publique credenciais, tokens, códigos de pareamento, números de telefone ou arquivos de sessão.
-
 ## Boas-vindas e despedidas
 
 Usados por administradores, dentro do grupo. Cada grupo tem a própria configuração.
