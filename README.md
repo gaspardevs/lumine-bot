@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://files.catbox.moe/1xv7i5.png" width="100%" alt="menu" >
+<img src="https://files.catbox.moe/3a9ckt.png" width="100%" alt="menu" >
 
 # 🌸 Lumine-Bot
 
