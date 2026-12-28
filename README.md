@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="800" height="400" alt="menu" src="https://files.catbox.moe/3a9ckt.png" />
+<img width="600" height="400" alt="menu" src="https://files.catbox.moe/3a9ckt.png" />
 
 
 
