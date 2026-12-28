@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="1500" height="600" alt="menu" src="https://github.com/user-attachments/assets/b4f2f0f0-5a32-4577-acfa-a51a2361a469" />
+<img width="800" height="400" alt="menu" src="https://files.catbox.moe/lvjcgi.png" />
 
 
 
